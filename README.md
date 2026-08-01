@@ -1,13 +1,15 @@
 # Broken API
 
-This project should run in docker.
+## Projekta apraksts
 
-Maybe you need to install something.
+Broken API ir vienkāršs Flask API projekts.
+Projekta mērķis ir palaist nelielu tīmekļa API servisu un pārbaudīt tā darbību ar Python testiem.
 
-Run:
+## Instalācija
 
-python server.py
+1. Lejupielādē projektu.
 
-Tests should pass.
+2. Izveido virtuālo vidi (pēc izvēles):
 
-Good luck.
+```bash
+python -m venv venv
